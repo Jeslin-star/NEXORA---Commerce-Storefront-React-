@@ -14,8 +14,13 @@ The application provides a simple and user-friendly shopping experience where us
 - **API Integration:** Fetch dynamic product information using the Fake Store API.
 - **Loading Indicators:** Display loading animations while fetching products.
 
-## NEXORA (E-COMMERCE WEBSITE)
+### NEXORA (E-COMMERCE WEBSITE)
+
+## NEXORA - MEN'S CLOTHING 
 <img width="1409" height="908" alt="Screenshot 2026-12-12 001345" src="https://github.com/user-attachments/assets/5789fd75-dde6-4c27-bc09-0126a499fd42" />
+
+## NEXORA - WOMEN'S CLOTHING 
+<img width="1414" height="917" alt="Screenshot 2026-12-12 001658" src="https://github.com/user-attachments/assets/71fa5225-6ed4-40af-b336-bcdd5f928527" />
 
 ## PRODUCT - ADD TO CART 
 <img width="1410" height="921" alt="Screenshot 2026-12-12 000607" src="https://github.com/user-attachments/assets/6c5cc444-1eb1-44ce-ab10-615692ee8e4a" />
