@@ -15,10 +15,13 @@ The application provides a simple and user-friendly shopping experience where us
 - **Loading Indicators:** Display loading animations while fetching products.
 
 ## NEXORA (E-COMMERCE WEBSITE)
-<img width="1892" height="923" alt="Screenshot 2026-12-11 234359" src="https://github.com/user-attachments/assets/faec8968-4956-4f99-9efe-fa7613e6046f" />
+<img width="1409" height="908" alt="Screenshot 2026-12-12 001345" src="https://github.com/user-attachments/assets/5789fd75-dde6-4c27-bc09-0126a499fd42" />
 
 ## PRODUCT - ADD TO CART 
 <img width="1410" height="921" alt="Screenshot 2026-12-12 000607" src="https://github.com/user-attachments/assets/6c5cc444-1eb1-44ce-ab10-615692ee8e4a" />
+
+## PRODUCT - CART LIST 
+<img width="1408" height="915" alt="Screenshot 2026-12-12 001941" src="https://github.com/user-attachments/assets/a2d172c6-b72f-430a-8117-edb41852786f" />
 
 ## Technologies Used
 
